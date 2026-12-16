@@ -1,8 +1,7 @@
 ![Banner](wallpaperflare.com_wallpaper.jpg)
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C9A050&center=true&vCenter=true&width=500&lines=Cargando+shaders...+17%25;Compilando+c%C3%B3digo
-" alt="Typing SVG" />
+  <img src="https://capsule-render.vercel.app/api?type=transparent&height=65&color=E11D48&fontColor=E11D48&fontSize=22&fontFamily=Orbitron&text=Cargando%20shaders...%201%25&animation=blinking" />
 </div>
 
 <div align="center">
