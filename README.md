@@ -1,4 +1,4 @@
-![Banner](wallpaperflare.com_wallpaper.jpg)
+![Banner](phantom-blade-zero-rp-3840x2160.jpg)
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=transparent&height=65&color=E11D48&fontColor=E11D48&fontSize=22&fontFamily=Orbitron&text=Cargando%20shaders...%201%25&animation=blinking" />
