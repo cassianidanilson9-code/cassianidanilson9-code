@@ -1,7 +1,7 @@
 ![Banner](wallpaperflare.com_wallpaper.jpg)
 
 <div align="center">
-  <img src="https://demolab.com" alt="Typing SVG" />
+  <img src="https://demolab.com..." alt="Typing SVG" />
 </div>
 
 <div align="center">
@@ -11,5 +11,3 @@
     <img alt="github-snake" src="https://githubusercontent.com" />
   </picture>
 </div>
-
-
